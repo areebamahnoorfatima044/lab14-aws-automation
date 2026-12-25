@@ -1,0 +1,13 @@
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.pem
+*.key
+*.tfplan
+.env
+.terraformrc
+terraform.rc
+crash.log
+ansible/inventory.ini
